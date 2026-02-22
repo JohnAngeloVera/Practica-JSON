@@ -39,4 +39,4 @@ Entre los recursos utilizados unicamente serian las paginas web de donde he saca
 
 3. Pagina donde he sacado las estadisticas:
 
-    - [ESPN estadisticas](https://espndeportes.espn.com/basquetbol/nba/equipo/_/nombre/gs/golden-state-warriors)
+    - [ESPN estadisticas](https://espndeportes.espn.com/basquetbol/nba/equipo/_/nombre/gs/golden-state-warriors)"# Practica-JSON" 
