@@ -1,0 +1,270 @@
+{
+    "empresa": {
+    "id": 234532,
+    "nombre": "National Basketball Association",
+    "siglas": "NBA",
+    "activa": true,
+    "equipos": [
+        {
+        "id": 456,
+        "nombre_equipo": "Golden State Warriors",
+        "conferencia": "Oeste",
+        "jugadores_estrella": [
+            {
+            "nombre_jugador": "Stephen Curry",
+            "puntos_promedio": 27.2,
+            "rebotes_promedio": 3.5,
+            "asistencias_promedio": 4.8
+            },
+            {
+            "nombre_jugador": "Draymond Green",
+            "puntos_promedio": 8.4,
+            "rebotes_promedio": 5.7,
+            "asistencias_promedio": 5.1
+            },
+            {
+            "nombre_jugador": "Jimmy Butler",
+            "puntos_promedio": 20.0,
+            "rebotes_promedio": 5.6,
+            "asistencias_promedio": 5.9
+            }
+        ],
+        "campeonatos_nba_ganados": [
+            {
+            "id": 1,
+            "fecha": 1956,
+            "jugadores_destacados": "Paul Arizin"
+            },
+            {
+            "id": 2,
+            "fecha": 1975,
+            "jugadores_destacados": "Rick Barry"
+            },
+            {
+            "id": 3,
+            "fecha": 2015,
+            "jugadores_destacados": [
+                "Stephen Curry",
+                "Klay Thompson",
+                "Draymond Green"
+            ]
+            },
+            {
+            "id": 4,
+            "fecha": 2017,
+            "jugadores_destacados": "Kevin Durant"
+            },
+            {
+            "id": 5,
+            "fecha": 2018,
+            "jugadores_destacados": "Kevin Durant"
+            },
+            {
+            "id": 6,
+            "fecha": 2022,
+            "jugadores_destacados": "Stephen Curry"
+            }
+        ]
+        },
+        {
+        "id": 457,
+        "nombre_equipo": "Los Angeles Lakers",
+        "conferencia": "Oeste",
+        "jugadores_estrella": [
+            {
+            "nombre_jugador": "LeBron James",
+            "puntos_promedio": 27.0,
+            "rebotes_promedio": 7.5,
+            "asistencias_promedio": 7.3
+            },
+            {
+            "nombre_jugador": "Anthony Davis",
+            "puntos_promedio": 24.5,
+            "rebotes_promedio": 10.2,
+            "asistencias_promedio": 2.5
+            },
+            {
+            "nombre_jugador": "Kobe Bryant",
+            "puntos_promedio": 25.0,
+            "rebotes_promedio": 5.2,
+            "asistencias_promedio": 4.7
+            }
+        ],
+        "campeonatos_nba_ganados": [
+            {
+            "id": 1,
+            "fecha": 1980,
+            "jugadores_destacados": "Magic Johnson"
+            },
+            {
+            "id": 2,
+            "fecha": 1985,
+            "jugadores_destacados": "Kareem Abdul-Jabbar"
+            },
+            {
+            "id": 3,
+            "fecha": 1987,
+            "jugadores_destacados": "Magic Johnson"
+            },
+            {
+            "id": 4,
+            "fecha": 2000,
+            "jugadores_destacados": "Shaquille O'Neal"
+            },
+            {
+            "id": 5,
+            "fecha": 2002,
+            "jugadores_destacados": [
+                "Shaquille O'Neal",
+                "Kobe Bryant"
+            ]
+            },
+            {
+            "id": 6,
+            "fecha": 2010,
+            "jugadores_destacados": "Kobe Bryant"
+            },
+            {
+            "id": 7,
+            "fecha": 2020,
+            "jugadores_destacados": "LeBron James"
+            }
+        ]
+        },
+        {
+        "id": 458,
+        "nombre_equipo": "Chicago Bulls",
+        "conferencia": "Este",
+        "jugadores_estrella": [
+            {
+            "nombre_jugador": "Michael Jordan",
+            "puntos_promedio": 30.1,
+            "rebotes_promedio": 6.2,
+            "asistencias_promedio": 5.3
+            },
+            {
+            "nombre_jugador": "Scottie Pippen",
+            "puntos_promedio": 16.1,
+            "rebotes_promedio": 6.4,
+            "asistencias_promedio": 5.2
+            },
+            {
+            "nombre_jugador": "Derrick Rose",
+            "puntos_promedio": 18.2,
+            "rebotes_promedio": 3.3,
+            "asistencias_promedio": 5.4
+            }
+        ],
+        "campeonatos_nba_ganados": [
+            {
+            "id": 1,
+            "fecha": 1991,
+            "jugadores_destacados": "Michael Jordan"
+            },
+            {
+            "id": 2,
+            "fecha": 1992,
+            "jugadores_destacados": [
+                "Michael Jordan",
+                "Scottie Pippen"
+            ]
+            },
+            {
+            "id": 3,
+            "fecha": 1993,
+            "jugadores_destacados": "Michael Jordan"
+            },
+            {
+            "id": 4,
+            "fecha": 1996,
+            "jugadores_destacados": [
+                "Michael Jordan",
+                "Scottie Pippen",
+                "Dennis Rodman"
+            ]
+            },
+            {
+            "id": 5,
+            "fecha": 1997,
+            "jugadores_destacados": "Michael Jordan"
+            },
+            {
+            "id": 6,
+            "fecha": 1998,
+            "jugadores_destacados": "Michael Jordan"
+            }
+        ]
+        },
+        { 
+        "id": 459,
+        "nombre_equipo": "Boston Celtics",
+        "conferencia": "Este",
+        "jugadores_estrella": [
+            {
+            "nombre_jugador": "Larry Bird",
+            "puntos_promedio": 24.3,
+            "rebotes_promedio": 10.0,
+            "asistencias_promedio": 6.3
+            },
+            {
+            "nombre_jugador": "Paul Pierce",
+            "puntos_promedio": 19.7,
+            "rebotes_promedio": 5.6,
+            "asistencias_promedio": 3.5
+            },
+            {
+            "nombre_jugador": "Jayson Tatum",
+            "puntos_promedio": 23.0,
+            "rebotes_promedio": 7.0,
+            "asistencias_promedio": 4.0
+            }
+        ],
+        "campeonatos_nba_ganados": [
+            {
+            "id": 1,
+            "fecha": 1957,
+            "jugadores_destacados": "Bill Russell"
+            },
+            {
+            "id": 2,
+            "fecha": 1963,
+            "jugadores_destacados": [
+                "Bill Russell",
+                "John Havlicek"
+            ]
+            },
+            {
+            "id": 3,
+            "fecha": 1981,
+            "jugadores_destacados": "Larry Bird"
+            },
+            {
+            "id": 4,
+            "fecha": 1984,
+            "jugadores_destacados": [
+                "Larry Bird",
+                "Kevin McHale"
+            ]
+            },
+            {
+            "id": 5,
+            "fecha": 2008,
+            "jugadores_destacados": [
+                "Paul Pierce",
+                "Kevin Garnett",
+                "Ray Allen"
+            ]
+            },
+            {
+            "id": 6,
+            "fecha": 2024,
+            "jugadores_destacados": [
+                "Jayson Tatum",
+                "Jaylen Brown"
+            ]
+            }
+        ]
+      }
+    ]
+  }
+}
